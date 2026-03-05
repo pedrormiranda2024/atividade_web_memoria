@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="jogo.js"></script>
+</head>
+<body>
+    <header>
+        <img class="logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1d4GOh2JQrcbSK5LZ5zUyeqX7E3SW3dR_RA&s" alt="">
+        <h1>Memory Game</h1>
+    </header>
+    <main>
+        <h1 id="nome" class="nome">Nome</h1>
+        <div class="icons">
+            <a href="game.html" onmouseover="mudarTexto('carro')" onmouseout="esconderTexto()" onclick="selectTipoDeJogo('carro')"><img src="imagens/carro.png" ></a>
+            <a href="game.html" onmouseover="mudarTexto('moto')"  onmouseout="esconderTexto()" onclick="selectTipoDeJogo('moto')"><img src="imagens/moto.png"></a>
+            <a href="game.html" onmouseover="mudarTexto('jet')" onmouseout="esconderTexto()" onclick="selectTipoDeJogo('jet')"><img src="imagens/jetski.png"></a>
+        </div>
+    </main>
+    <footer>
+        <p>Desenvolvimento: Pedro Rodrigo Miranda dos Santos</p>
+    </footer>
+</body>
+</html>

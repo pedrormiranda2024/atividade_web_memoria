@@ -1,0 +1,86 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+header {
+    background-image: linear-gradient(to right, blue, aquamarine);
+    height: 120px;
+}
+
+h1 {
+    text-align: center;
+    padding-top: 30px;
+    color: white;
+    font-size: 50px;
+    text-shadow: 5px 5px 3px black;
+}
+
+.logo {
+    height: 100px;
+    width: 100px;
+    border-radius: 60px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.titulojogo {
+    color:black;
+    text-shadow: 3px 3px 10px yellow;
+}
+
+footer {
+    background-image: linear-gradient(to right, blue, aquamarine);
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 50px;
+    text-align: center;
+}
+
+.icons {
+    margin-top: 100px;
+    text-align: center;
+}
+img {
+    height: 300px;
+    width: 300px;
+    margin: 20px;
+    border-radius: 30px;
+    box-shadow: 10px 10px 5px darkblue;
+}
+img:hover {
+    width: 315px;
+    opacity: 0.6;
+}
+
+.nome {
+    color: blue;
+    visibility:hidden;
+}
+
+p {
+    padding-top: 15px;
+    color: white;
+    text-shadow: 2px 2px 3px black;
+}
+
+.gridcarros {
+    display: grid;
+    grid-template-columns: repeat(4, 300px); /* 4 colunas */
+    gap: 50px; /* espaço entre eles */
+    justify-content: center; /* centraliza o grid */
+    margin-top: 100px;
+}
+
+.gridcarros div {
+    height: 190px;
+    width: 300px;
+    background-color: rgb(250, 197, 99);
+    border: solid orange 2px;
+    border-radius: 20px;
+    box-shadow: 8px 8px 5px orange;
+}
+
+
